@@ -4,6 +4,10 @@ An offline desktop application for electronics, instrumentation and field-servic
 
 Project prepared for **Hassan Riabi**, Electronics & Instrumentation Engineer. Version 1.0.0.
 
+## Application Preview
+
+![Instrumentation Engineering Toolkit](Screenshot 2026-12-26 184800 python.png)
+
 ## Features
 
 - **4–20 mA and 0–10 V scaling:** convert signals to engineering values and back, for configurable ascending process ranges.
